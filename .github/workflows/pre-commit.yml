@@ -10,3 +10,5 @@ name: Pre-commit
 jobs:
   pre-commit:
     uses: bakerboy448/.github/.github/workflows/pre-commit.yml@main
+    with:
+      runner: '"ubuntu-latest"'
